@@ -1,0 +1,15 @@
+{
+  "name": "sageroots",
+  "private": true,
+  "workspaces": [
+    "web",
+    "studio"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace web run dev",
+    "dev:studio": "npm --workspace studio run dev",
+    "build": "npm --workspace web run build",
+    "lint": "npm --workspace web run lint"
+  }
+}
+
